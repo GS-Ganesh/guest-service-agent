@@ -3,3 +3,4 @@
 *.pem
 secrets/
 *.log
+__pycache__/

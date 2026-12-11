@@ -1,0 +1,17 @@
+{
+  "conversations": [
+    {"id": "conv-1", "guest": "Guest A", "unit": "Unit 1", "check_in": "2030-01-10", "check_out": "2030-01-14", "updated_at": "2030-01-10T09:00:00", "messages": [{"author": "guest", "text": "Can we check in early today?"}]},
+    {"id": "conv-2", "guest": "Guest B", "unit": "Unit 2", "check_in": "2030-01-08", "check_out": "2030-01-12", "updated_at": "2030-01-10T09:01:00", "messages": [{"author": "guest", "text": "The heater is not working and I want a refund."}]},
+    {"id": "conv-3", "guest": "Guest C", "unit": "Unit 3", "check_in": "2030-01-09", "check_out": "2030-01-11", "updated_at": "2030-01-10T09:02:00", "messages": [{"author": "guest", "text": "Could we get fresh towels please?"}]},
+    {"id": "conv-4", "guest": "Guest D", "unit": "Unit 4", "check_in": "2030-01-09", "check_out": "2030-01-13", "updated_at": "2030-01-10T08:30:00", "messages": [{"author": "guest", "text": "What is the wifi password?"}, {"author": "host", "text": "It is on the card beside the router."}]},
+    {"id": "conv-5", "guest": "Guest E", "unit": "Unit 5", "check_in": "2030-01-10", "check_out": "2030-01-15", "updated_at": "2030-01-10T08:20:00", "messages": [{"author": "guest", "text": "Where is the parking?"}]},
+    {"id": "conv-6", "guest": "Guest F", "unit": "Unit 6", "check_in": "2030-01-07", "check_out": "2030-01-10", "updated_at": "2030-01-10T08:10:00", "messages": [{"author": "guest", "text": "Thank you!"}]}
+  ],
+  "reservations": [
+    {"unit": "Unit 1", "check_in": "2030-01-06", "check_out": "2030-01-10", "status": "confirmed"}
+  ],
+  "webhook_queue": [
+    {"conversation_id": "conv-1", "received_at": "2030-01-10T09:00:05", "status": "PENDING"},
+    {"conversation_id": "conv-2", "received_at": "2030-01-10T09:01:05", "status": "PENDING"}
+  ]
+}
